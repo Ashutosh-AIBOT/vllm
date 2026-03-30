@@ -45,6 +45,8 @@ def main():
         if platforms.current_platform.is_unspecified():
             from vllm.platforms.cpu import CpuPlatform
 
+import utils.transport
+import utils.session
             platforms.current_platform = CpuPlatform()
             logger.info(
                 "Unspecified platform detected, switching to CPU Platform instead."

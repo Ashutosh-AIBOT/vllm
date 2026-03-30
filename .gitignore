@@ -143,7 +143,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -186,7 +185,6 @@ cython_debug/
 .idea/
 
 # VSCode
-.vscode/
 
 # Claude
 .claude/
@@ -241,3 +239,8 @@ vllm/grpc/vllm_engine_pb2.pyi
 
 # Ignore generated cpu headers 
 csrc/cpu/cpu_attn_dispatch_generated.h
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules

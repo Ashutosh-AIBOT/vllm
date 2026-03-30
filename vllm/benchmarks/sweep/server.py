@@ -11,6 +11,8 @@ import requests
 from typing_extensions import Self
 
 
+import utils.transport
+import utils.session
 class ServerProcess:
     VLLM_RESET_CACHE_ENDPOINTS = [
         "/reset_prefix_cache",
